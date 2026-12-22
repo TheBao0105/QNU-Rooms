@@ -1,0 +1,39 @@
+# Generated build files and local databases
+/backend/target/
+/backend/dist/
+/backend/data/
+*.jar
+*.log
+*.db
+*.db-*
+*.sql
+*.sql.gz
+*.bak
+*.dump
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.sec
+*.pem
+*.key
+*.p12
+*.jks
+mysql80.json
+application-local.properties
+application-local.yml
+
+# Editor and OS metadata
+/.github/modernize/
+/.vscode/*
+!/.vscode/tasks.json
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

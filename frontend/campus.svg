@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 670">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bedffa"/><stop offset="1" stop-color="#fff3d7"/></linearGradient>
+ <linearGradient id="glass" x2=".4" y2="1"><stop stop-color="#6b9bbc"/><stop offset="1" stop-color="#184b85"/></linearGradient>
+ <linearGradient id="front" x2="0" y2="1"><stop stop-color="#226398"/><stop offset="1" stop-color="#103363"/></linearGradient>
+ <pattern id="windows" width="34" height="44" patternUnits="userSpaceOnUse"><rect width="34" height="44" fill="#fdf1d1"/><rect x="3" y="3" width="28" height="29" fill="url(#glass)"/><path d="M17 3v29M3 10h28" stroke="#adcadd" stroke-width="2"/><path d="M0 36h34" stroke="#d7c3a1" stroke-width="4"/></pattern>
+ <pattern id="wing" width="50" height="57" patternUnits="userSpaceOnUse"><rect width="50" height="57" fill="#f8d7a1"/><rect x="3" y="3" width="42" height="43" fill="#305988"/><rect x="6" y="5" width="36" height="32" fill="url(#glass)"/><path d="M25 5v32M6 15h36" stroke="#aec9d4" stroke-width="2"/><path d="M0 45h50" stroke="#fff5db" stroke-width="5"/></pattern>
+ <g id="palm"><path d="M-3 0Q9-85 0-148Q18-88 6 0" fill="#694f4c"/>
+ <path fill="#13655f" d="M0-145Q-43-190-82-138q47-18 75-5-55-13-54 49 17-36 61-47-37 26-19 68 3-33 23-67 27 15 22 60 24-40-19-67 45 4 63 43 0-40-43-55l44 6q-17-27-63-1 11-33 39-34-30-15-47 31-20-50-58-36 35 4 58 48"/>
+ <path fill="#459b75" d="M0-146q-28-43-82 8 45-35 82-8m0 0q12-40 47-42-39-7-47 42m0 0q28-35 71-7-45-14-71 7"/></g>
+ <g id="tree"><rect x="-5" y="-90" width="10" height="90" fill="#554846"/><path fill="#21685d" d="M0-30q-80 0-47-48-13-34 21-39 29-48 61-6 39 0 31 39 35 57-66 54"/><path fill="#579c6c" d="M-49-73q-17-41 23-45 40-56 72 4-25-8-34 8-25-8-31 17z"/></g>
+</defs>
+<rect width="820" height="670" fill="url(#sky)"/>
+<circle cx="621" cy="168" r="78" fill="#fff8d5"/>
+<g fill="#fff" opacity=".75"><path d="M-30 204q21-37 87-30 39-62 99 3 46-4 71 27zM485 232q25-23 65-18 38-51 88-6 57-13 111 24zM118 107q8-19 66-13 30-39 70 2 24-6 62 11z"/></g>
+<g stroke="#4378a8" stroke-width="3" fill="none"><path d="M419 155q12 0 21 10 3-11 18-15M471 121q10 0 18 8 4-9 16-12M531 164q10-2 15 5 4-8 12-8"/></g>
+<path fill="#96c5d4" d="M0 345Q180 235 310 322T580 310T820 290V560H0"/>
+<path fill="#75aeba" d="M0 408Q120 304 341 381T650 355T820 350V600H0"/>
+<g transform="translate(224 172) skewY(-5)"><rect x="-11" y="-7" width="183" height="385" fill="#fff4d6"/><rect width="170" height="365" fill="url(#windows)"/><rect x="-18" y="-20" width="193" height="14" fill="#e6b272"/><path d="M172-20l87 45v346h-87" fill="#af8160"/><path d="M185 7v354m22-341v341m21-330v330m21-319v319" stroke="#435c79" stroke-width="12"/></g>
+<g transform="translate(506 367) skewY(-8)"><rect width="325" height="200" fill="url(#wing)"/><path d="M-10 0h350" stroke="#fff4d6" stroke-width="12"/></g>
+<g transform="translate(-4 322) skewY(7)"><rect width="350" height="215" fill="url(#wing)"/><path d="M-10 0h370" stroke="#fff4d6" stroke-width="12"/></g>
+<rect x="310" y="341" width="230" height="205" fill="#f7ce90"/>
+<rect x="328" y="402" width="194" height="136" fill="url(#glass)"/>
+<path d="M325 405h200M325 458h200M366 408v128m41-128v128m41-128v128m41-128v128" stroke="#fff2d3" stroke-width="9"/>
+<path d="M292 336h268v17H292zm8 56h251v14H300z" fill="#fff9df"/>
+<text x="425" y="381" font-family="Arial" font-weight="bold" font-size="24" letter-spacing="6" fill="#235293" text-anchor="middle">QNU</text>
+<path d="M0 535h820v150H0z" fill="#69a77b"/><path fill="#f4e5cd" d="M348 534h159l166 150H141z"/>
+<path d="M315 539h224m-235 9h246m-259 10h270" stroke="#c3b19e" stroke-width="6"/>
+<use href="#tree" transform="translate(70 545) scale(1.45)"/><use href="#tree" transform="translate(194 545) scale(.8)"/>
+<use href="#tree" transform="translate(613 543) scale(.77)"/><use href="#tree" transform="translate(793 542) scale(1.55)"/>
+<use href="#palm" transform="translate(231 552) scale(1.26)"/><use href="#palm" transform="translate(682 570) scale(1.7)"/>
+<use href="#palm" transform="translate(106 595) scale(2.15)"/>
+<path d="M0 535q48-25 77 15 70-29 103 17 46-12 64 27 73-2 104 76H0M820 537q-59-20-91 22-48-19-71 21-62-7-82 42-40-3-78 48h322" fill="url(#front)"/>
+</svg>
